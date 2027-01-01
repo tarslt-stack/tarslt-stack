@@ -1,6 +1,6 @@
 # Hi, I'm Fatima 👋
 
-**Data Science student (BUT, French three-year university degree)**, Statistical Exploration and Modelling track · IUT de Metz, France
+**Data Science student (BUT, French three-year university degree)**, Statistical Exploration and Modelling Track · IUT de Metz, France
 
 I'm interested in data analysis, statistical modelling and data visualisation, turning raw data into clear results that support decisions.
 
